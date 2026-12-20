@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日热点 · 网址已更换</title>
+<link rel="canonical" href="https://daybrief-cn.github.io/">
+<script>
+  const page = location.pathname.split('/').pop();
+  const known = ['archive.html','category.html','detail.html'].includes(page) ? page : '';
+  location.replace('https://daybrief-cn.github.io/' + known + location.search + location.hash);
+</script>
+</head>
+<body>
+<p>每日热点已迁至 <a href="https://daybrief-cn.github.io/">daybrief-cn.github.io</a>。</p>
+</body>
+</html>
